@@ -1,15 +1,13 @@
-import { movies } from "../data/movies";
+type Props = {
+  synopsis: string;
+};
 
-export default function Synopsis() {
-    const movie = movies[0];
+export default function Synopsis({ synopsis }: Props) {
+  return (
+    <section className="mt-6 rounded-2xl bg-white p-6 shadow-sm">
+      <h2 className="text-xl font-bold">줄거리</h2>
 
-    return (
-        <section className="mt-6 rounded-2xl bg-white p-6 shadow-sm">
-            <h2 className="text-xl font-bold">줄거리</h2>
-
-            <p className="mt-4 leading-relaxed text-stone-600">
-                {movie.synopsis}
-            </p>
-        </section>
-    );
+      <p className="mt-4 leading-relaxed text-stone-600">{synopsis}</p>
+    </section>
+  );
 }

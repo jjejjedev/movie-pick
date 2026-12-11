@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+# MOVIE PICK
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+AUDREY HEPBURN · CLASSIC FILMS
 
-Currently, two official plugins are available:
+오드리 헵번의 클래식 영화를 소개하는 영화 정보 웹 애플리케이션입니다.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 사용 기술
 
-## React Compiler
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- Python HTTP Server
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 주요 기능
 
-## Expanding the Oxlint configuration
+- 영화 목록 및 상세 정보
+- 영화 제목 검색
+- 장르별 필터
+- 영화 찜하기 및 찜 목록 확인
+- localStorage를 활용한 찜 목록 저장
+- 리뷰 작성 및 평균 평점 갱신
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## 실행 방법
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### 1. Python 서버 실행
+
+```bash
+cd server
+uv run python -m http.server 8000
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. React 개발 서버 실행
+
+새로운 터미널에서 프로젝트 폴더로 이동한 후 실행합니다.
+
+```bash
+npm install
+npm run dev
+```
+
+브라우저에서 http://localhost:5173 에 접속합니다.
